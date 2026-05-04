@@ -1,0 +1,2 @@
+# Data-Analytics---Electrical-Vehicle-charging-infrastructure-in-the-UK
+I have been looking at data from the Department for Transport and Zap Map on electric vehicle charging infrastructure in the UK. I have focused on what I found most interesting and most important in the data — the overall growth picture, how charging provision varies across different regions, where chargers are actually located and sales trending.
